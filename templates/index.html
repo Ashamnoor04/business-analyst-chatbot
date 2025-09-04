@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Analyst Bot</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <div class="header-content">
+                <h1>AnalystBot 🤖</h1>
+                <p>Your AI Business Consultant</p>
+            </div>
+            <button class="clear-btn" id="clear-btn" title="Clear Chat">✖</button>
+        </div>
+        <div class="chat-window" id="chat-window">
+            </div>
+        <div class="typing-indicator" id="typing-indicator" style="display: none;">
+            <span></span><span></span><span></span>
+        </div>
+        <form class="chat-form" id="chat-form">
+            <input type="text" id="message-input" placeholder="Describe your business problem..." autocomplete="off" required>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
